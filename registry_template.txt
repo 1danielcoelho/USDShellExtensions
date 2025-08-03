@@ -1,0 +1,115 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usda]
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usda\shell]
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usda\shell\USD]
+"MUIVerb"="USD"
+"SubCommands"=""
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usda\shell\USD\shell]
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usda\shell\USD\shell\usdview]
+@="Open with usdview"
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usda\shell\USD\shell\usdview\command]
+@="\"<template>\\setupusd.bat\" usdview \"%1\""
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usda\shell\USD\shell\flatten]
+@="Flatten"
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usda\shell\USD\shell\flatten\command]
+@="\"<template>\\flatten.bat\" \"%1\""
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usda\shell\USD\shell\flattenstack]
+@="Flatten with references and payloads"
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usda\shell\USD\shell\flattenstack\command]
+@="\"<template>\\flatten_stack.bat\" \"%1\""
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usda\shell\USD\shell\tousdc]
+@="Convert to .usdc"
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usda\shell\USD\shell\tousdc\command]
+@="\"<template>\\convert_to_usdc.bat\" \"%1\""
+
+
+
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usdc]
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usdc\shell]
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usdc\shell\USD]
+"MUIVerb"="USD"
+"SubCommands"=""
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usdc\shell\USD\shell]
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usdc\shell\USD\shell\usdview]
+@="Open with usdview"
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usdc\shell\USD\shell\usdview\command]
+@="\"<template>\\setupusd.bat\" usdview \"%1\""
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usdc\shell\USD\shell\flatten]
+@="Flatten"
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usdc\shell\USD\shell\flatten\command]
+@="\"<template>\\flatten.bat\" \"%1\""
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usdc\shell\USD\shell\flattenstack]
+@="Flatten with references and payloads"
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usdc\shell\USD\shell\flattenstack\command]
+@="\"<template>\\flatten_stack.bat\" \"%1\""
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usdc\shell\USD\shell\tousda]
+@="Convert to .usda"
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usdc\shell\USD\shell\tousda\command]
+@="\"<template>\\convert_to_usda.bat\" \"%1\""
+
+
+
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usd]
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usd\shell]
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usd\shell\USD]
+"MUIVerb"="USD"
+"SubCommands"=""
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usd\shell\USD\shell]
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usd\shell\USD\shell\usdview]
+@="Open with usdview"
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usd\shell\USD\shell\usdview\command]
+@="\"<template>\\setupusd.bat\" usdview \"%1\""
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usd\shell\USD\shell\flatten]
+@="Flatten"
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usd\shell\USD\shell\flatten\command]
+@="\"<template>\\flatten.bat\" \"%1\""
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usd\shell\USD\shell\flattenstack]
+@="Flatten with references and payloads"
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usd\shell\USD\shell\flattenstack\command]
+@="\"<template>\\flatten_stack.bat\" \"%1\""
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usd\shell\USD\shell\tousda]
+@="Convert to .usda"
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usd\shell\USD\shell\tousda\command]
+@="\"<template>\\convert_to_usda.bat\" \"%1\""
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usd\shell\USD\shell\tousdc]
+@="Convert to .usdc"
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.usd\shell\USD\shell\tousdc\command]
+@="\"<template>\\convert_to_usdc.bat\" \"%1\""
